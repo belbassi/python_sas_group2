@@ -2,4 +2,16 @@ from 9 to 10:
 	created a while true loop to wait for a specific input from the user then break
 	used for loop with range function 
 	did an exercice that Ai generated about a connexion attempts that will lock ur account if its 5 or more , used continue , break  and raise exception 
+from 10 to 11:
+	created a script to get the sum of n
+	another one for table of multiplication
+	tested them with verifier.py and the output is OK
+	watched some a pool in india getting raped by indians
+	pushed my work on github
+	analyzed how the tester works
+	creating a better version of the tester with more test cases
+from 11 to 12;30
+	created suite de syracuse in bonus
+	created un sapin using stars in bonus
 
+		
