@@ -1,0 +1,5 @@
+from 9 to 10:
+	created a while true loop to wait for a specific input from the user then break
+	used for loop with range function 
+	did an exercice that Ai generated about a connexion attempts that will lock ur account if its 5 or more , used continue , break  and raise exception 
+
