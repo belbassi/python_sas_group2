@@ -3,4 +3,6 @@ def double(number):
 assert double(2) == 4
 assert double(4) == 8
 print("all is good")
-
+def greet():
+    ...
+print(greet())
